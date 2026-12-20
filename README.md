@@ -38,4 +38,4 @@ Want something like this built? Book a Fit Call for $249 at paddock20.com/discov
 
 ---
 
-© 2026 Paddock20. Digest. Develop. Deliver.™ Share this document in full and unaltered, with credit to Paddock20. Please don't edit it or reuse its screens or text elsewhere. Screens show sample data. Client, product and vehicle maker names belong to their owners; no endorsement implied. Not an offer or a warranty.
+© 2026 Paddock20. Digest. Develop. Deliver.™ Share this document in full and unaltered, with credit to Paddock20. Please don't edit it or reuse its screens or text elsewhere. Screens show sample data. Client, product and vehicle manufacturer names belong to their owners; no endorsement implied. Not an offer or a warranty.
