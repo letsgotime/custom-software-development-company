@@ -1,8 +1,8 @@
 # Paddock20: What We Build, and How We Build It
 
-Public Edition, published December 13, 2026. A 23-page deck from Paddock20 on the operations management software we build for owner-led businesses: what each app does, how it is built, what each app has, and how sign-in and data are protected. This is a draft for review.
+Published December 13, 2026. A 23-page deck from Paddock20 on the operations management software we build for owner-led businesses: what each app does, how it is built, what each app has, and how sign-in and data are protected.
 
-[Open the PDF](Paddock20-What-We-Build-Public-Edition.pdf)
+[Open the PDF](Paddock20-What-We-Build.pdf)
 
 ## Pages
 
