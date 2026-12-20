@@ -2,7 +2,7 @@
 
 Published December 13, 2026. A 23-page deck from Paddock20 on the operations management software we build for owner-led businesses: what each app does, how it is built, what each app has, and how sign-in and data are protected.
 
-[Open the PDF](Paddock20-What-We-Build.pdf)
+[Read it online](https://letsgotime.github.io/paddock20-what-we-build/) · [Open the PDF](Paddock20-What-We-Build.pdf)
 
 ## Pages
 
@@ -38,4 +38,4 @@ Want something like this built? Book a Fit Call for $249 at paddock20.com/discov
 
 ---
 
-© 2026 Paddock20. Digest. Develop. Deliver.™ Public edition. You may share this document in full and unaltered, with credit to Paddock20. Please don't edit it or reuse its screens or text elsewhere. Screens show sample data. Client, product and vehicle maker names belong to their owners; no endorsement implied. Not an offer or a warranty.
+© 2026 Paddock20. Digest. Develop. Deliver.™ Share this document in full and unaltered, with credit to Paddock20. Please don't edit it or reuse its screens or text elsewhere. Screens show sample data. Client, product and vehicle maker names belong to their owners; no endorsement implied. Not an offer or a warranty.
