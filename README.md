@@ -1,8 +1,8 @@
-# Paddock20: What We Build, and How We Build It
+# Custom software development company: what Paddock20 builds, and how
 
 Published December 13, 2026. A 23-page deck from Paddock20 on the operations management software we build for owner-led businesses: what each app does, how it is built, what each app has, and how sign-in and data are protected.
 
-[Read it online](https://letsgotime.github.io/paddock20-what-we-build/) · [Open the PDF](Paddock20-What-We-Build.pdf)
+[Read it online](https://letsgotime.github.io/custom-software-development-company/) · [Open the PDF](Paddock20-What-We-Build.pdf)
 
 ## Pages
 
